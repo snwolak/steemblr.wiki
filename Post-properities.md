@@ -38,10 +38,10 @@ Description of database post properities used in steemblr components.
 
 **active_votes** - array of objects, active votes on the post with percent, voter, weight and other properities,
 
-**title** - string type, main title of the post
+**title** - string type, main title of the post,
 
 **total_payout_value.replace, pending_payout_value.replace, 
-total_pending_payout_value.replace, curator_payout_value.replace** - string type, token value of the post
+total_pending_payout_value.replace, curator_payout_value.replace** - string type, token value of the post,
 
-
+**body** - string type, body of the post used for older post when steemblr_body is not present.
 
